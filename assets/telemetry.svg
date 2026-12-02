@@ -3,33 +3,33 @@
 <style>.d{fill:#6f86b3;font-size:10px}.w{fill:#d7e5ff;font-size:12px}.h{fill:#38f2c8;font-size:11px;font-weight:700;letter-spacing:1px}.bar{transform-origin:bottom;animation:g .9s ease-out both}@keyframes g{from{transform:scaleY(0)}}</style>
 <rect width="900" height="250" rx="12" fill="#070b14"/><rect x=".5" y=".5" width="899" height="249" rx="12" fill="none" stroke="#1d2f55"/>
 <text class="h" x="24" y="30">COMMIT ACTIVITY · LAST 26 WEEKS</text>
-<rect class="bar" style="animation-delay:0.00s" x="24" y="128" width="14" height="47" rx="2" fill="#38f2c8" fill-opacity="0.63"/>
-<rect class="bar" style="animation-delay:0.03s" x="42" y="128" width="14" height="47" rx="2" fill="#38f2c8" fill-opacity="0.63"/>
-<rect class="bar" style="animation-delay:0.06s" x="60" y="162" width="14" height="13" rx="2" fill="#38f2c8" fill-opacity="0.42"/>
-<rect class="bar" style="animation-delay:0.09s" x="78" y="169" width="14" height="6" rx="2" fill="#38f2c8" fill-opacity="0.39"/>
-<rect class="bar" style="animation-delay:0.12s" x="96" y="162" width="14" height="13" rx="2" fill="#38f2c8" fill-opacity="0.42"/>
-<rect class="bar" style="animation-delay:0.15s" x="114" y="172" width="14" height="3" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
-<rect class="bar" style="animation-delay:0.18s" x="132" y="172" width="14" height="3" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
-<rect class="bar" style="animation-delay:0.21s" x="150" y="162" width="14" height="13" rx="2" fill="#38f2c8" fill-opacity="0.42"/>
-<rect class="bar" style="animation-delay:0.24s" x="168" y="128" width="14" height="47" rx="2" fill="#38f2c8" fill-opacity="0.63"/>
-<rect class="bar" style="animation-delay:0.27s" x="186" y="137" width="14" height="38" rx="2" fill="#38f2c8" fill-opacity="0.57"/>
-<rect class="bar" style="animation-delay:0.30s" x="204" y="166" width="14" height="9" rx="2" fill="#38f2c8" fill-opacity="0.41"/>
+<rect class="bar" style="animation-delay:0.00s" x="24" y="120" width="14" height="55" rx="2" fill="#38f2c8" fill-opacity="0.68"/>
+<rect class="bar" style="animation-delay:0.03s" x="42" y="125" width="14" height="50" rx="2" fill="#38f2c8" fill-opacity="0.64"/>
+<rect class="bar" style="animation-delay:0.06s" x="60" y="163" width="14" height="12" rx="2" fill="#38f2c8" fill-opacity="0.42"/>
+<rect class="bar" style="animation-delay:0.09s" x="78" y="168" width="14" height="7" rx="2" fill="#38f2c8" fill-opacity="0.39"/>
+<rect class="bar" style="animation-delay:0.12s" x="96" y="164" width="14" height="11" rx="2" fill="#38f2c8" fill-opacity="0.41"/>
+<rect class="bar" style="animation-delay:0.15s" x="114" y="171" width="14" height="4" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
+<rect class="bar" style="animation-delay:0.18s" x="132" y="170" width="14" height="5" rx="2" fill="#38f2c8" fill-opacity="0.38"/>
+<rect class="bar" style="animation-delay:0.21s" x="150" y="157" width="14" height="18" rx="2" fill="#38f2c8" fill-opacity="0.45"/>
+<rect class="bar" style="animation-delay:0.24s" x="168" y="136" width="14" height="39" rx="2" fill="#38f2c8" fill-opacity="0.58"/>
+<rect class="bar" style="animation-delay:0.27s" x="186" y="143" width="14" height="32" rx="2" fill="#38f2c8" fill-opacity="0.54"/>
+<rect class="bar" style="animation-delay:0.30s" x="204" y="157" width="14" height="18" rx="2" fill="#38f2c8" fill-opacity="0.45"/>
 <rect class="bar" style="animation-delay:0.33s" x="222" y="173" width="14" height="2" rx="2" fill="#38f2c8" fill-opacity="0.35"/>
-<rect class="bar" style="animation-delay:0.36s" x="240" y="172" width="14" height="3" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
-<rect class="bar" style="animation-delay:0.39s" x="258" y="65" width="14" height="110" rx="2" fill="#38f2c8" fill-opacity="1.00"/>
-<rect class="bar" style="animation-delay:0.42s" x="276" y="153" width="14" height="22" rx="2" fill="#38f2c8" fill-opacity="0.48"/>
-<rect class="bar" style="animation-delay:0.45s" x="294" y="106" width="14" height="69" rx="2" fill="#38f2c8" fill-opacity="0.76"/>
-<rect class="bar" style="animation-delay:0.48s" x="312" y="109" width="14" height="66" rx="2" fill="#38f2c8" fill-opacity="0.74"/>
-<rect class="bar" style="animation-delay:0.51s" x="330" y="128" width="14" height="47" rx="2" fill="#38f2c8" fill-opacity="0.63"/>
-<rect class="bar" style="animation-delay:0.54s" x="348" y="103" width="14" height="72" rx="2" fill="#38f2c8" fill-opacity="0.78"/>
-<rect class="bar" style="animation-delay:0.57s" x="366" y="156" width="14" height="19" rx="2" fill="#38f2c8" fill-opacity="0.46"/>
-<rect class="bar" style="animation-delay:0.60s" x="384" y="112" width="14" height="63" rx="2" fill="#38f2c8" fill-opacity="0.72"/>
-<rect class="bar" style="animation-delay:0.63s" x="402" y="131" width="14" height="44" rx="2" fill="#38f2c8" fill-opacity="0.61"/>
-<rect class="bar" style="animation-delay:0.66s" x="420" y="172" width="14" height="3" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
-<rect class="bar" style="animation-delay:0.69s" x="438" y="173" width="14" height="2" rx="2" fill="#38f2c8" fill-opacity="0.35"/>
-<rect class="bar" style="animation-delay:0.72s" x="456" y="169" width="14" height="6" rx="2" fill="#38f2c8" fill-opacity="0.39"/>
-<rect class="bar" style="animation-delay:0.75s" x="474" y="159" width="14" height="16" rx="2" fill="#38f2c8" fill-opacity="0.44"/>
-<text class="d" x="24" y="196">429 contributions in the last year · peak week 35</text>
+<rect class="bar" style="animation-delay:0.36s" x="240" y="140" width="14" height="35" rx="2" fill="#38f2c8" fill-opacity="0.56"/>
+<rect class="bar" style="animation-delay:0.39s" x="258" y="106" width="14" height="69" rx="2" fill="#38f2c8" fill-opacity="0.76"/>
+<rect class="bar" style="animation-delay:0.42s" x="276" y="157" width="14" height="18" rx="2" fill="#38f2c8" fill-opacity="0.45"/>
+<rect class="bar" style="animation-delay:0.45s" x="294" y="102" width="14" height="73" rx="2" fill="#38f2c8" fill-opacity="0.78"/>
+<rect class="bar" style="animation-delay:0.48s" x="312" y="131" width="14" height="44" rx="2" fill="#38f2c8" fill-opacity="0.61"/>
+<rect class="bar" style="animation-delay:0.51s" x="330" y="115" width="14" height="60" rx="2" fill="#38f2c8" fill-opacity="0.71"/>
+<rect class="bar" style="animation-delay:0.54s" x="348" y="65" width="14" height="110" rx="2" fill="#38f2c8" fill-opacity="1.00"/>
+<rect class="bar" style="animation-delay:0.57s" x="366" y="164" width="14" height="11" rx="2" fill="#38f2c8" fill-opacity="0.41"/>
+<rect class="bar" style="animation-delay:0.60s" x="384" y="111" width="14" height="64" rx="2" fill="#38f2c8" fill-opacity="0.73"/>
+<rect class="bar" style="animation-delay:0.63s" x="402" y="127" width="14" height="48" rx="2" fill="#38f2c8" fill-opacity="0.63"/>
+<rect class="bar" style="animation-delay:0.66s" x="420" y="171" width="14" height="4" rx="2" fill="#38f2c8" fill-opacity="0.37"/>
+<rect class="bar" style="animation-delay:0.69s" x="438" y="90" width="14" height="85" rx="2" fill="#38f2c8" fill-opacity="0.85"/>
+<rect class="bar" style="animation-delay:0.72s" x="456" y="122" width="14" height="53" rx="2" fill="#38f2c8" fill-opacity="0.66"/>
+<rect class="bar" style="animation-delay:0.75s" x="474" y="97" width="14" height="78" rx="2" fill="#38f2c8" fill-opacity="0.81"/>
+<text class="d" x="24" y="196">798 contributions in the last year · peak week 62</text>
 <text class="h" x="520" y="30">LANGUAGE MIX (OWNED REPOS)</text>
 <rect x="520" y="42" width="108" height="10" rx="2" fill="#38f2c8"/>
 <text class="w" x="520" y="74"><tspan fill="#38f2c8">■</tspan> Python <tspan class="d">30%</tspan></text>
@@ -45,7 +45,7 @@
 <text class="w" x="520" y="154"><tspan fill="#9aa7c7">■</tspan> Jupyter Notebook <tspan class="d">4%</tspan></text>
 <text class="h" x="520" y="178">RECENT PUSHES</text>
 <text class="w" x="520" y="198">Ayush85 <tspan class="d">1d ago</tspan></text>
-<text class="w" x="520" y="214">IOT <tspan class="d">28d ago</tspan></text>
-<text class="w" x="520" y="230">Ayush85.github.io <tspan class="d">31d ago</tspan></text>
-<text class="d" x="24" y="238">generated 2026-12-01 18:32 UTC from the GitHub API</text>
+<text class="w" x="520" y="214">IOT <tspan class="d">29d ago</tspan></text>
+<text class="w" x="520" y="230">Ayush85.github.io <tspan class="d">32d ago</tspan></text>
+<text class="d" x="24" y="238">generated 2026-12-02 23:48 UTC from the GitHub API</text>
 </svg>
